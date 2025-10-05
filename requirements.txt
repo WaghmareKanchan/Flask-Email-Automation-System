@@ -1,0 +1,10 @@
+Flask
+Flask-Mail
+Flask-Login
+Flask-SQLAlchemy
+Flask-Bcrypt
+python-dotenv
+pandas
+openpyxl
+email-validator
+mysql-connector-python
